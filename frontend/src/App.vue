@@ -693,16 +693,6 @@ onUnmounted(() => {
 	font: inherit;
 }
 
-.info-container {
-	width:35%;
-	float:right;
-}
-
-.map-container {
-	position: relative;
-	width: 60%;
-}
-
 .map-legend {
 	position: absolute;
 	z-index: 1000;
@@ -776,12 +766,31 @@ p {
 	content: "";
 	display: table;
 	clear: both;
+	display: flex;
+	gap: 4rem;
+	width: 100%;
+}
+
+.map-container {
+	flex: 2;
+	min-width: 0;
+	order: 1;
+}
+
+.info-container {
+	flex: 1;
+	min-width: 0;
+	order: 2;
+}
+
+.map {
+	width: 100%;
+	height: 560px;
 }
 
 @media (max-width:1024px) {
 	.info-container {
 		width:auto;
-		float:none;
 		padding: 2rem 0;
 		order: 2;
 	}
