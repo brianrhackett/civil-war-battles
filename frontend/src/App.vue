@@ -775,6 +775,7 @@ p {
 	flex: 2;
 	min-width: 0;
 	order: 1;
+	position: relative;
 }
 
 .info-container {
